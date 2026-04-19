@@ -1,0 +1,106 @@
+{
+  "theme": "light",
+  "archetype": "Swiss & High-Contrast",
+  "design_philosophy": "Bold, authoritative, and unapologetically data-driven. This is not a soft, friendly SaaS startup; this is a high-performance Google Ads optimization firm. We use extreme contrast, brutalist typography, and geometric precision to signal competence, ROI, and technical mastery.",
+  "colors": {
+    "background": {
+      "default": "#FBFBFB",
+      "alt": "#F3F4F6",
+      "inverse": "#0A0A0A"
+    },
+    "text": {
+      "primary": "#0A0A0A",
+      "secondary": "#4B5563",
+      "inverse": "#FBFBFB"
+    },
+    "brand": {
+      "primary": "#FF3B30",
+      "primary_hover": "#D63026",
+      "accent": "#FF4500"
+    },
+    "border": {
+      "default": "#0A0A0A",
+      "subtle": "rgba(10, 10, 10, 0.1)",
+      "inverse": "rgba(251, 251, 251, 0.2)"
+    }
+  },
+  "typography": {
+    "headings": {
+      "family": "'Clash Display', 'Cabinet Grotesk', sans-serif",
+      "weight_strategy": "Radical contrast. Use font-black (900) for hero hooks and font-light (300) for subheadings. Never use standard medium weights for primary headings.",
+      "tracking": "tracking-tighter"
+    },
+    "body": {
+      "family": "'IBM Plex Sans', sans-serif",
+      "weight": "font-normal",
+      "tracking": "tracking-normal"
+    },
+    "mono": {
+      "family": "'IBM Plex Mono', monospace",
+      "usage": "Data points, ROAS metrics, overlines, and labels. Always uppercase, tracking-widest."
+    },
+    "hierarchy": {
+      "h1": "text-5xl md:text-6xl font-black uppercase leading-none",
+      "h2": "text-4xl md:text-5xl font-bold uppercase leading-tight",
+      "h3": "text-2xl md:text-3xl font-semibold",
+      "body": "text-base text-gray-700 leading-relaxed",
+      "overline": "text-xs font-mono uppercase tracking-[0.2em] text-red-500"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Generous. Use p-8, p-12, p-16 to create breathing room. Negative space is a design element.",
+    "grid_system": "Bento Grid (Mode A: Tetris Grid). Mix col-span-4 and col-span-8. Prioritize asymmetry.",
+    "borders": "Expose the skeleton. Use grid borders (border-r border-b border-black) on lists, features, and pricing."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-black text-white hover:bg-red-500 hover:text-white transition-colors duration-300 rounded-none px-8 py-4 font-bold uppercase tracking-wide border-2 border-black",
+      "secondary": "bg-transparent text-black hover:bg-black hover:text-white transition-colors duration-300 rounded-none px-8 py-4 font-bold uppercase tracking-wide border-2 border-black"
+    },
+    "cards": {
+      "style": "Flat backgrounds (bg-white or bg-gray-50), crisp 1px solid black border (border-black), NO soft shadows. Use hard brutalist shadow on hover: shadow-[4px_4px_0px_#0A0A0A] transition-all duration-200 -translate-y-1.",
+      "radius": "rounded-none"
+    },
+    "inputs": {
+      "style": "border-b-2 border-black bg-transparent px-0 py-3 rounded-none focus:ring-0 focus:border-red-500 transition-colors placeholder:text-gray-400 font-mono text-sm"
+    },
+    "tags": {
+      "style": "px-3 py-1 border border-black text-xs font-mono uppercase bg-gray-100"
+    }
+  },
+  "motion": {
+    "hover": "Snappy, not floaty. Use transition-all duration-200 ease-in-out.",
+    "scroll": "Use Framer Motion to stagger bento grid items on entrance (y: 20, opacity: 0 -> y: 0, opacity: 1, duration: 0.4)."
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://images.pexels.com/photos/16117734/pexels-photo-16117734.jpeg",
+      "description": "Dramatic upward view of a glass skyscraper with blue sky, representing scale, technical precision, and upward growth. Use with a white/gray gradient overlay to ensure text contrast.",
+      "category": "hero"
+    },
+    "texture_abstract": {
+      "url": "https://images.pexels.com/photos/3137073/pexels-photo-3137073.jpeg",
+      "description": "Minimalistic abstract design featuring white geometric lines. Great for 'Our Process' or 'Services' section backgrounds to kill digital flatness.",
+      "category": "background"
+    },
+    "case_study_visual": {
+      "url": "https://images.pexels.com/photos/30972899/pexels-photo-30972899.jpeg",
+      "description": "Textured orange abstract pattern. Use as an accent image or card background in the 'Results / Case Studies' section to break the monochrome look and inject energy.",
+      "category": "feature"
+    },
+    "office_meeting": {
+      "url": "https://images.unsplash.com/photo-1540760029765-138c8f6d2eac?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMG1lZXRpbmclMjBoaWdoJTIwZW5kfGVufDB8fHx8MTc3NjYyNTI5MXww&ixlib=rb-4.1.0&q=85",
+      "description": "High-end corporate meeting room. Use in the 'About Us' or 'Contact' section to build trust and show professionalism.",
+      "category": "about"
+    }
+  },
+  "instructions_to_main_agent": [
+    "MANDATORY: Install lucide-react and react-icons for brand logos (Google, Meta, TikTok) instead of using random images.",
+    "MANDATORY: DO NOT use 'rounded-lg', 'rounded-xl', or 'shadow-lg'. This is a Swiss Brutalist design. Everything must be 'rounded-none' or max 'rounded-sm', with sharp 1px borders ('border-black') and hard block shadows ('shadow-[4px_4px_0px_#000]').",
+    "MANDATORY: Use pure HTML+Tailwind for high-level structure to ensure asymmetry and overlap. Use customized Shadcn for forms, dialogs, and select dropdowns (strip their default soft radii).",
+    "MANDATORY: Emphasize numbers. In the Case Studies/Results section, ROAS and CPA metrics must be massive (text-6xl or 7xl) and in font-mono.",
+    "MANDATORY: The Navigation bar must be crisp. Glassmorphism is allowed ONLY if it has a sharp 1px border. Otherwise, use solid white with a black bottom border.",
+    "MANDATORY: Implement a scrolling marquee ('react-fast-marquee') displaying Google Ads keywords or performance metrics (e.g., '+240% ROAS • DECREASED CPA • GOOGLE PARTNER • CONVERSION TRACKING') in large, bold uppercase font.",
+    "MANDATORY: Include 'data-testid' on all buttons, form inputs, and navigation links."
+  ]
+}
