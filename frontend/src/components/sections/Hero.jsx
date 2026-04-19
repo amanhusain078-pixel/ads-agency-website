@@ -27,11 +27,11 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.05 }}
             className="font-display text-5xl md:text-7xl lg:text-[8.5rem] font-black uppercase leading-[0.9] tracking-tighter"
           >
-            We make
+            Google Ads,
             <br />
-            Google Ads
+            done right for
             <br />
-            <span className="text-[#ff3b30]">print money.</span>
+            <span className="text-[#ff3b30]">small budgets.</span>
           </motion.h1>
 
           <motion.p
@@ -40,10 +40,11 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="mt-8 max-w-xl text-lg text-gray-700 leading-relaxed"
           >
-            Foxcom Media is a performance agency obsessed with one metric —
-            <span className="font-semibold text-black"> your return on ad spend.</span>{" "}
-            We audit, restructure and scale Google Ads accounts for
-            ecommerce and lead-gen brands spending $5k–$500k/month.
+            Foxcom Media helps small businesses and local operators get more
+            out of every dollar they put into Google. We specialise in
+            accounts spending{" "}
+            <span className="font-semibold text-black">$500 – $5,000/month</span>{" "}
+            — the range most agencies won't even pick up the phone for.
           </motion.p>
 
           <motion.div
@@ -66,11 +67,11 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.35 }}
             className="mt-12 flex items-center gap-6 font-mono text-xs uppercase tracking-widest text-gray-600"
           >
-            <span>★ Google Partner</span>
+            <span>★ Google Ads certified</span>
             <span className="w-1 h-1 bg-gray-400" />
-            <span>$42M+ managed</span>
+            <span>60+ small businesses helped</span>
             <span className="w-1 h-1 bg-gray-400" />
-            <span>180+ accounts</span>
+            <span>Transparent reporting</span>
           </motion.div>
         </div>
 
@@ -83,27 +84,27 @@ export default function Hero() {
         >
           <div className="brut-card-dark p-8 relative">
             <div className="flex items-start justify-between">
-              <span className="tag-dark">Live ROAS</span>
+              <span className="tag-dark">Typical result</span>
               <TrendingUp className="text-[#ff4500]" size={22} />
             </div>
             <p className="font-mono text-6xl md:text-7xl font-bold mt-6 tracking-tight">
-              7.4<span className="text-[#ff4500]">x</span>
+              2.8<span className="text-[#ff4500]">x</span>
             </p>
             <p className="font-mono text-xs uppercase tracking-widest text-gray-400 mt-2">
-              avg client, last 90 days
+              avg ROAS lift, first 90 days
             </p>
             <div className="mt-8 border-t border-white/20 pt-6 space-y-3">
               <div className="flex justify-between font-mono text-sm">
                 <span className="text-gray-400">CPA reduced</span>
-                <span className="font-bold">−48%</span>
+                <span className="font-bold">−28%</span>
               </div>
               <div className="flex justify-between font-mono text-sm">
-                <span className="text-gray-400">CVR lifted</span>
-                <span className="font-bold">+127%</span>
+                <span className="text-gray-400">Wasted clicks cut</span>
+                <span className="font-bold">−35%</span>
               </div>
               <div className="flex justify-between font-mono text-sm">
-                <span className="text-gray-400">Wasted spend cut</span>
-                <span className="font-bold">$2.1M</span>
+                <span className="text-gray-400">Monthly spend</span>
+                <span className="font-bold">$500–$5k</span>
               </div>
             </div>
           </div>

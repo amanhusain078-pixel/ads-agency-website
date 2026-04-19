@@ -13,38 +13,38 @@ const services = [
   {
     icon: Target,
     num: "01",
-    title: "Account Audits",
-    desc: "A forensic 74-point teardown of your account, tracking, and funnel. You keep the document whether or not we work together.",
+    title: "Account Audit",
+    desc: "A 30-point review of your account — structure, tracking, ad copy, budgets. You get a clear, plain-English checklist of what to fix first.",
   },
   {
     icon: Layers,
     num: "02",
-    title: "Campaign Restructure",
-    desc: "Clean SKAG-free structure — ASC/PMax, tight Search themes, and negative strategy that starves garbage traffic.",
+    title: "Campaign Setup & Cleanup",
+    desc: "We rebuild messy accounts into a simple structure with the right match types, negatives, and budget splits — nothing fancy, just done properly.",
   },
   {
     icon: LineChart,
     num: "03",
-    title: "Performance Max & Shopping",
-    desc: "Feed optimization, asset groups tuned per margin, and audience signals that actually feed the algorithm what it needs.",
+    title: "Shopping & Performance Max",
+    desc: "For small ecommerce: a clean product feed, realistic asset groups, and bidding guardrails so Google doesn't burn your budget.",
   },
   {
     icon: MousePointerClick,
     num: "04",
-    title: "Landing Page & CRO",
-    desc: "We rebuild the pages your ads point at. Faster LCP, sharper offer, better forms — CVR wins stack with CPC wins.",
+    title: "Landing Page Review",
+    desc: "We look at the page your ads send people to and give you a short list of fixes — faster load, clearer CTA, fewer distractions.",
   },
   {
     icon: Radar,
     num: "05",
     title: "Conversion Tracking",
-    desc: "Server-side GA4, enhanced conversions, offline imports. Clean data in, confident bidding out.",
+    desc: "Proper GA4 + Google Ads conversion tracking so you know which clicks actually make you money — not just which ones get engaged.",
   },
   {
     icon: Wrench,
     num: "06",
     title: "Ongoing Optimization",
-    desc: "Weekly testing cadence: bidding, creatives, audiences, landing pages. Reported in a dashboard your CFO can read.",
+    desc: "Weekly check-ins on your account: pausing waste, testing new ads, adjusting bids. Monthly report in plain language.",
   },
 ];
 
@@ -66,9 +66,9 @@ export default function Services() {
           </div>
           <div className="col-span-12 md:col-span-7 md:col-start-6 flex items-end">
             <p className="text-lg text-gray-700 max-w-xl leading-relaxed">
-              Six plays. Zero fluff. Every engagement starts with an audit and
-              ends with a profitable, compounding Google Ads program you could
-              take in-house tomorrow.
+              Six straightforward plays. No jargon, no vanity metrics. Every
+              engagement starts with an honest audit and ends with a small-budget
+              Google Ads account that actually works.
             </p>
           </div>
         </div>

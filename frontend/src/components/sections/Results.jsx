@@ -3,39 +3,39 @@ import { motion } from "framer-motion";
 
 const cases = [
   {
-    client: "DTC Skincare Brand",
-    industry: "Ecommerce",
-    metric: "7.4x",
-    metricLabel: "ROAS",
-    sub: "Up from 2.1x in 92 days",
-    copy: "Restructured PMax into asset groups by margin tier. Killed 38% of wasted spend in first 3 weeks.",
+    client: "Local Dental Practice",
+    industry: "Local Services",
+    metric: "2.6x",
+    metricLabel: "more calls",
+    sub: "$800/mo budget, 4 months",
+    copy: "Tight keyword list, call-only campaigns, and clean location targeting. Killed 40% of unqualified clicks.",
     accent: "bg-[#ff3b30]",
   },
   {
-    client: "B2B SaaS Platform",
-    industry: "Lead Generation",
-    metric: "−62%",
+    client: "Independent Coffee Roaster",
+    industry: "Small Ecommerce",
+    metric: "−34%",
     metricLabel: "CPA",
-    sub: "From $412 to $158 per SQL",
-    copy: "Search overhaul + offline conversion imports let Google bid on revenue, not form fills.",
+    sub: "$1,200/mo spend",
+    copy: "Shopping feed cleaned up, search intent sorted by margin, and landing page simplified to one clear CTA.",
     accent: "bg-black",
   },
   {
-    client: "Premium Furniture",
-    industry: "Ecommerce",
-    metric: "+310%",
-    metricLabel: "Revenue",
-    sub: "At same ad budget, 6 months",
-    copy: "Shopping feed rebuilt from the ground up. 4k SKUs categorized, GTINs fixed, merch prioritized by margin.",
+    client: "Freelance Consultant",
+    industry: "Lead Generation",
+    metric: "+48%",
+    metricLabel: "leads",
+    sub: "At same $600/mo budget",
+    copy: "Rewrote ad copy around problems (not services), added proper conversion tracking, and trimmed wasted match types.",
     accent: "bg-[#ff4500]",
   },
 ];
 
 const stats = [
-  { k: "$42M+", v: "Ad spend managed" },
-  { k: "180+", v: "Accounts optimized" },
-  { k: "4.1x", v: "Avg ROAS lift" },
-  { k: "94%", v: "Client retention" },
+  { k: "60+", v: "Small businesses helped" },
+  { k: "$500", v: "Starting monthly spend" },
+  { k: "2.8x", v: "Avg ROAS lift" },
+  { k: "0", v: "Long-term contracts" },
 ];
 
 export default function Results() {

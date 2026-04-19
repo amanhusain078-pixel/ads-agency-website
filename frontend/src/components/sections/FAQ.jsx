@@ -9,27 +9,27 @@ import {
 const faqs = [
   {
     q: "What kind of businesses do you work with?",
-    a: "Ecommerce and lead-gen brands spending between $5k and $500k per month on Google Ads. We specialize in performance accounts where revenue (not vanity metrics) is the north star.",
+    a: "Small businesses, local services, and solo founders spending roughly $500 – $5,000 per month on Google Ads. If you're bigger than that, we're happy to recommend a partner who's a better fit.",
   },
   {
     q: "Do you require long-term contracts?",
-    a: "No. Month-to-month after the first 90 days. We earn the renewal. If you're not seeing compounding ROAS improvements by month three, you should leave.",
+    a: "No. Everything is month-to-month with 14 days notice. We'd rather earn the renewal every month than lock you into something you don't want.",
   },
   {
     q: "How is Foxcom different from other Google Ads agencies?",
-    a: "Three things: (1) we charge flat fees, not a percentage of spend; (2) every account is run by a senior strategist — no junior handoffs; (3) we rebuild the landing pages too, because the click is only half the battle.",
+    a: "We actually focus on small budgets. Most agencies have a $3,000/mo minimum spend or take a 10–15% cut of your ad spend. We charge a flat, honest fee and treat a $600 account with the same care as a $6,000 one.",
   },
   {
-    q: "What does the free audit include?",
-    a: "A 45-minute walkthrough of our 74-point account review: structure, tracking, creative, landing pages, competitive gaps, and a 90-day roadmap. It's yours whether or not we work together.",
+    q: "What does the starter audit include?",
+    a: "A 30-point review of your account — structure, keywords, conversion tracking, budget allocation, ad copy — plus a 30-minute call walking you through what to fix first. You keep the checklist whether or not we work together.",
   },
   {
     q: "Do you manage Meta, TikTok, or LinkedIn ads?",
-    a: "No — Google is the only platform we claim expertise on. When you pay for a specialist, you should get a specialist. We'll happily recommend partners for the rest.",
+    a: "No. Google Ads is the only thing we do. Specialisation is the reason we can keep fees low and results reliable.",
   },
   {
-    q: "How soon can we start seeing results?",
-    a: "Week 1–2 is the audit and planning phase. Most clients see their first meaningful CPA reduction within the first 30 days post-restructure. Compounding gains show up from month three onward.",
+    q: "How soon should I expect to see results?",
+    a: "Most accounts see a meaningful drop in wasted spend within the first 2–3 weeks. Real ROAS or CPA gains typically show up around month two. We're honest — small-budget accounts take a little longer because there's less data to learn from.",
   },
 ];
 

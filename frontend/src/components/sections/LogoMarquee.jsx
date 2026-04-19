@@ -2,14 +2,14 @@ import React from "react";
 import Marquee from "react-fast-marquee";
 
 const items = [
-  "+240% ROAS",
-  "GOOGLE PARTNER",
-  "DECREASED CPA",
-  "SEARCH · PMAX · SHOPPING",
-  "CONVERSION TRACKING",
-  "B2B LEAD GEN",
-  "ECOMMERCE SCALE",
-  "FULL-FUNNEL ATTRIBUTION",
+  "BETTER ROAS",
+  "GOOGLE ADS CERTIFIED",
+  "LOWER CPA",
+  "SEARCH · PMAX · LOCAL",
+  "SMALL BUSINESS FOCUSED",
+  "LEAD GEN & ECOMMERCE",
+  "HONEST REPORTING",
+  "NO LONG CONTRACTS",
 ];
 
 export default function LogoMarquee() {

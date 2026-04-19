@@ -3,19 +3,19 @@ import { Quote } from "lucide-react";
 
 const quotes = [
   {
-    q: "Foxcom cut our Google CPA nearly in half in the first 60 days. It was the first time in two years our CFO smiled at a marketing invoice.",
+    q: "Foxcom trimmed the obvious waste out of our account in the first month. Our cost-per-lead dropped by about a third — and they explain everything in plain English.",
     a: "Maya Okafor",
-    r: "VP Growth, Lumen DTC",
+    r: "Owner, Okafor Dental",
   },
   {
-    q: "They don't pitch tactics, they pitch a P&L. That's rare. Their audit alone paid for the entire first year of retainer.",
+    q: "They're the first agency to actually treat a $1k/month budget seriously. No pushy upsell, just steady, honest work.",
     a: "Ben Sørensen",
     r: "Founder, Northline Outdoor",
   },
   {
-    q: "We'd been through three agencies. Foxcom was the first to actually care about what happened after the click.",
+    q: "We'd tried running ads ourselves for a year and mostly burned money. Three months in with Foxcom and we're finally getting real enquiries, not tyre kickers.",
     a: "Priya Ramaswamy",
-    r: "Head of Marketing, Finley SaaS",
+    r: "Freelance Consultant",
   },
 ];
 

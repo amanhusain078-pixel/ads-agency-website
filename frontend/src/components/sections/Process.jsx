@@ -4,27 +4,27 @@ import { motion } from "framer-motion";
 const steps = [
   {
     num: "01",
-    title: "Deep Audit",
+    title: "Audit",
     time: "Week 1",
-    desc: "74-point teardown across structure, tracking, creative, landing pages and competitive landscape. Delivered as a loom + written doc.",
+    desc: "30-point review of your account, tracking, ad copy, and landing pages. You get a prioritised checklist and a 30-min walkthrough call.",
   },
   {
     num: "02",
-    title: "Plan & Forecast",
+    title: "Plan",
     time: "Week 2",
-    desc: "We model expected CPA, ROAS, and spend glidepath tied to your business goals. You approve the roadmap before we touch the account.",
+    desc: "We agree a realistic monthly target and a simple roadmap. No fantasy forecasts — just what's achievable at your current spend.",
   },
   {
     num: "03",
     title: "Rebuild",
-    time: "Week 3–4",
-    desc: "Fresh campaign structure, tracking overhaul, asset refresh, landing page iteration. Launch under conservative budgets first.",
+    time: "Week 3",
+    desc: "Fresh, clean campaign structure. Fixed tracking. Tightened keywords and ad copy. Launched under your existing budget.",
   },
   {
     num: "04",
-    title: "Scale & Compound",
+    title: "Optimize",
     time: "Ongoing",
-    desc: "Weekly optimization cadence, monthly strategic reviews, quarterly business-model-level planning. Your ROAS compounds.",
+    desc: "Weekly tweaks, monthly plain-English report. No lock-in — cancel any month with 14 days notice.",
   },
 ];
 

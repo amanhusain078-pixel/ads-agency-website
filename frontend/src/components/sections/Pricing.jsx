@@ -4,51 +4,51 @@ import { motion } from "framer-motion";
 
 const tiers = [
   {
-    name: "Audit",
-    price: "$1,500",
+    name: "Starter Audit",
+    price: "$149",
     cadence: "one-time",
-    desc: "For teams running Google Ads in-house who want a senior outside eye.",
+    desc: "For owners running their own Google Ads who want a senior eye on the account.",
     features: [
-      "74-point account teardown",
-      "Tracking & GA4 review",
-      "Competitive landscape",
-      "90-day action roadmap",
-      "60-min strategy call",
+      "30-point account review",
+      "Tracking & conversions check",
+      "Wasted-spend report",
+      "30-day action checklist",
+      "30-min walkthrough call",
     ],
     highlight: false,
     cta: "Start with an audit",
   },
   {
-    name: "Scale",
-    price: "$4,500",
+    name: "Grow",
+    price: "$449",
     cadence: "/ month",
-    desc: "Full-service management for brands spending $20k–$150k/month on Google.",
+    desc: "Hands-on management for small businesses spending $500–$2,500/month on Google Ads.",
     features: [
-      "Everything in Audit",
+      "Everything in the audit",
+      "Campaign restructure",
       "Weekly optimization",
-      "Campaign restructure & PMax",
-      "Landing page iteration",
-      "Conversion tracking overhaul",
-      "Weekly reporting dashboard",
+      "Keyword & negative updates",
+      "Basic conversion tracking",
+      "Monthly plain-English report",
     ],
     highlight: true,
-    cta: "Book discovery call",
+    cta: "Book a call",
   },
   {
-    name: "Enterprise",
-    price: "Custom",
-    cadence: "",
-    desc: "For accounts spending $150k+/month or multi-market, multi-account setups.",
+    name: "Scale",
+    price: "$899",
+    cadence: "/ month",
+    desc: "For growing businesses spending $2,500–$5,000/month who want faster iteration.",
     features: [
-      "Dedicated strategist + ops",
-      "Multi-account governance",
-      "Offline conversion imports",
-      "Custom attribution model",
-      "Quarterly BOD-style reviews",
-      "SLA + Slack channel",
+      "Everything in Grow",
+      "Search + PMax + Shopping",
+      "Landing page suggestions",
+      "Enhanced conversion tracking",
+      "Bi-weekly strategy call",
+      "Quarterly review",
     ],
     highlight: false,
-    cta: "Talk to sales",
+    cta: "Book a call",
   },
 ];
 
@@ -69,8 +69,8 @@ export default function Pricing() {
             </h2>
           </div>
           <p className="col-span-12 md:col-span-5 text-gray-700 leading-relaxed md:self-end">
-            We charge a fixed monthly fee, not a % of your ad spend. Our
-            incentive is to make your account more efficient — not bigger.
+            We charge a flat monthly fee, never a percentage of your ad spend.
+            No long-term contracts. Cancel any month with 14 days notice.
           </p>
         </div>
 

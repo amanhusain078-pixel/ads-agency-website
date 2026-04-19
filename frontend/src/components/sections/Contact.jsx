@@ -13,12 +13,12 @@ import {
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
 const spendBands = [
-  "< $5k / mo",
-  "$5k – $20k / mo",
-  "$20k – $50k / mo",
-  "$50k – $150k / mo",
-  "$150k+ / mo",
-  "Not yet running ads",
+  "Not running ads yet",
+  "< $500 / mo",
+  "$500 – $1,500 / mo",
+  "$1,500 – $3,000 / mo",
+  "$3,000 – $5,000 / mo",
+  "$5,000+ / mo",
 ];
 
 export default function Contact() {
@@ -77,8 +77,9 @@ export default function Contact() {
             <span className="text-[#ff4500]">free audit.</span>
           </h2>
           <p className="mt-8 text-gray-300 leading-relaxed max-w-md">
-            Tell us about your account. If you're a fit, we'll send a 45-minute
-            teardown video within 3 business days — free, no strings.
+            Tell us about your account and what you're trying to achieve. If
+            you're a fit, we'll send a short, honest audit within 3 business
+            days — no pressure, no hard sell.
           </p>
 
           <dl className="mt-12 space-y-6 font-mono text-sm border-t border-white/20 pt-8">
